@@ -1,0 +1,7 @@
+selenium
+pandas
+openpyxl
+python-dateutil
+pyautogui
+pyperclip
+pywin32
